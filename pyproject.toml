@@ -1,0 +1,26 @@
+[project]
+name = "api-router"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rkasitz", email = "rylankasitz@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "canvass-api",
+    "custom-py-utils",
+    "eviction-api",
+]
+
+[project.scripts]
+api-router = "api_router:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+canvass-api = { git = "https://github.com/rkasitz/canvass-api.git" }
+eviction-api = { git = "https://github.com/rkasitz/eviction-api.git" }
+custom-py-utils = { git = "https://github.com/rkasitz/custom-py-utils.git" }
